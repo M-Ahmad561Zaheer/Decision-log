@@ -1,0 +1,210 @@
+I want you to act as a senior product designer, senior frontend engineer, and experienced SaaS product builder.
+
+We need to build a polished web product called "Decision Log" using React or Astro. I have 24 hours to complete and submit this assignment, although the official task specifies a 60-minute build challenge.
+
+First, carefully understand the complete product requirements below. Do not immediately start generating random components. Think about the product, its users, visual direction, user experience, architecture, and deployment requirements before implementation.
+
+## PRODUCT OVERVIEW
+
+Product name: Decision Log
+
+Decision Log is a lightweight product that helps founders, product managers, and development teams document important project decisions.
+
+The application should help users quickly understand:
+- What was decided.
+- Why the decision was made.
+- When it happened.
+- Whether the decision is still active or has been superseded.
+
+The product should feel like a real SaaS tool that a professional product team could actually use.
+
+## MOST IMPORTANT REQUIREMENT: LANDING PAGE
+
+The landing page is more important than the actual product demo.
+
+Build a convincing, premium-quality marketing landing page that communicates clarity, confidence, and momentum.
+
+The landing page should immediately explain why preserving important decisions matters.
+
+Use this headline as initial inspiration:
+
+"Every important decision has a story. Don't lose it."
+
+Create an effective supporting description and a prominent "Try Demo" CTA.
+
+Suggested landing page sections:
+1. Navigation bar with product logo and links.
+2. Hero section with a strong headline and CTA.
+3. Product preview showing an actual representation of the application.
+4. Problem section explaining why teams lose important decisions.
+5. Solution and benefits.
+6. Core features.
+7. Final CTA section.
+8. Minimal footer.
+
+The landing page must feel intentional, credible, and professionally designed.
+
+## DESIGN DIRECTION
+
+I want a restrained, modern, editorial SaaS aesthetic.
+
+Visual inspiration:
+- Linear
+- Notion
+- Raycast
+- Well-designed modern productivity software.
+
+Design preferences:
+- Warm off-white or neutral background.
+- Charcoal or near-black typography.
+- A subtle green accent color.
+- Excellent typography hierarchy.
+- Consistent spacing.
+- Clean layouts.
+- Subtle borders.
+- Minimal shadows.
+- Carefully designed buttons and interactive states.
+
+Avoid:
+- Generic AI-generated SaaS designs.
+- Excessive gradients.
+- Random colorful cards.
+- Unnecessary glassmorphism.
+- Excessive rounded corners.
+- Decorative elements without purpose.
+- Emoji-based UI.
+- Generic dashboard templates.
+- Repetitive sections.
+- Unnecessary animations.
+
+The final design should look like it was thoughtfully designed by an experienced human product designer.
+
+Challenge your own design decisions instead of accepting your first output.
+
+## PRODUCT DEMO
+
+When users click "Try Demo", they must enter the actual working application.
+
+The demo must include:
+
+1. Dashboard with useful summary statistics.
+2. List of decisions.
+3. Create a new decision.
+4. View decision details.
+5. Edit an existing decision.
+6. Delete a decision.
+7. Change decision status between Active and Superseded.
+8. Search decisions.
+9. Filter decisions by status and category.
+10. Useful empty states and sample data.
+
+Each decision should contain:
+- Decision title.
+- Category.
+- Description of what was decided.
+- Reason explaining why it was decided.
+- Decision date.
+- Status.
+
+Preload realistic sample decisions so the demo looks populated when opened.
+
+Use localStorage for temporary persistence. No backend, authentication, external database, or API is needed.
+
+All buttons and interactive controls must work correctly.
+
+## TECHNICAL STACK
+
+Use:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Lucide React icons
+- React Router or HashRouter if appropriate for GitHub Pages compatibility.
+
+Keep the project architecture clean and maintainable.
+
+Create reusable components where appropriate.
+
+Avoid unnecessary dependencies.
+
+## RESPONSIVENESS
+
+The complete experience must work on:
+- Desktop.
+- Tablet.
+- Mobile.
+
+Pay particular attention to dashboard navigation, decision forms, cards, typography, and spacing on small screens.
+
+## DEPLOYMENT
+
+The application must be publicly deployed using GitHub Pages.
+
+Configure the Vite base path correctly.
+
+Make sure navigation and page refreshes work after deployment.
+
+Do not assume deployment is successful until you have verified the deployed URL.
+
+## QUALITY REQUIREMENTS
+
+This is an evaluation assignment.
+
+The reviewer will assess:
+- Product thinking.
+- Visual design quality.
+- Frontend implementation.
+- Functional completeness.
+- Responsiveness.
+- Attention to detail.
+- Deployment quality.
+
+The product must not look AI-generated.
+
+Use realistic content, consistent visual language, deliberate design decisions, and polished interactions.
+
+Do not add features simply to make the application look more complex.
+
+## IMPORTANT WORKING INSTRUCTIONS
+
+Before writing code:
+
+1. Inspect the current working directory.
+2. Check whether a project already exists.
+3. Understand the environment and available tools.
+4. Propose a concise project structure and implementation plan.
+5. Identify potential GitHub Pages deployment issues.
+
+Then implement the project in logical phases.
+
+Do not stop after producing a plan. Continue with implementation unless an important decision genuinely requires my input.
+
+After implementation:
+
+1. Run the project.
+2. Check for TypeScript errors.
+3. Check the browser console.
+4. Test every major interaction.
+5. Verify responsive layouts.
+6. Fix visual inconsistencies.
+7. Verify the GitHub Pages deployment.
+
+Be critical of your own work. If something looks generic, unfinished, inconsistent, or unnecessarily complicated, improve it.
+
+Do not fabricate testimonials, customer numbers, integrations, or claims about existing users.
+
+## FINAL DELIVERABLES
+
+I need:
+1. Complete working React application.
+2. Professional marketing landing page.
+3. Functional interactive demo.
+4. Responsive design.
+5. Public GitHub Pages deployment.
+6. GitHub repository ready for submission.
+7. A short explanation of the design and technical decisions, including what was deliberately not built.
+
+One special requirement: I must personally preserve the exact original AI prompts used during this assignment in a separate file. Do not generate, rewrite, polish, or fabricate that file. I will maintain it myself.
+
+Start by inspecting the project and presenting your concise implementation plan. Then proceed phase by phase.
