@@ -2,7 +2,7 @@
 
 A lightweight record of what a team decided, why, when, and whether it still holds.
 
-**Live demo:** _added after the first GitHub Pages deploy_
+**Live demo:** https://m-ahmad561zaheer.github.io/Decision-log/
 
 The project has two parts that share one design language:
 
