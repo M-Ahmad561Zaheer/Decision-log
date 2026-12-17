@@ -25,7 +25,7 @@ export function DecisionRow({ decision, query = '', showSummary = true, asStatic
     <>
       <Ref value={decision.ref} className="hidden pt-px md:block" />
       <div className="min-w-0">
-        <div className="mb-1 flex items-center gap-2 text-xs text-ink-3 md:hidden">
+        <div className="mb-1 flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-ink-3 *:whitespace-nowrap md:hidden">
           <Ref value={decision.ref} />
           <span aria-hidden>·</span>
           <span>{categoryLabel(decision.category)}</span>
